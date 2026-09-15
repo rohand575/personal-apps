@@ -53,8 +53,8 @@ export default function AppCard({ app, index }: Props) {
     <a
       href={app.url}
       className={[
-        'group animate-rise relative flex flex-col gap-5 overflow-hidden rounded-[var(--radius-card)]',
-        'border border-[var(--color-hairline)] bg-[var(--color-surface)] p-6 sm:p-7',
+        'group animate-rise relative flex flex-col gap-3.5 overflow-hidden rounded-2xl sm:gap-5 sm:rounded-[var(--radius-card)]',
+        'border border-[var(--color-hairline)] bg-[var(--color-surface)] p-4 sm:p-7',
         'shadow-[var(--shadow-soft)] ring-1 ring-transparent transition-all duration-300 ease-out',
         'hover:-translate-y-1 hover:shadow-[var(--shadow-lift)]',
         'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400',
@@ -65,7 +65,7 @@ export default function AppCard({ app, index }: Props) {
     >
       <div className="flex items-center justify-between">
         <span
-          className={`flex h-14 w-14 items-center justify-center rounded-2xl text-3xl transition-transform duration-300 group-hover:scale-110 ${accent.tile}`}
+          className={`flex h-11 w-11 items-center justify-center rounded-xl text-2xl transition-transform duration-300 group-hover:scale-110 sm:h-14 sm:w-14 sm:rounded-2xl sm:text-3xl ${accent.tile}`}
           aria-hidden="true"
         >
           {app.icon}
@@ -85,11 +85,11 @@ export default function AppCard({ app, index }: Props) {
         </svg>
       </div>
 
-      <div className="flex flex-col gap-1.5">
-        <h2 className="text-lg font-semibold tracking-tight text-[var(--color-ink)]">
+      <div className="flex flex-col gap-1 sm:gap-1.5">
+        <h2 className="text-base font-semibold tracking-tight text-[var(--color-ink)] sm:text-lg">
           {app.name}
         </h2>
-        <p className="text-sm leading-relaxed text-[var(--color-muted)]">
+        <p className="text-xs leading-relaxed text-[var(--color-muted)] sm:text-sm">
           {app.description}
         </p>
       </div>
