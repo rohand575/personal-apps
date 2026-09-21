@@ -34,4 +34,12 @@ export const apps: AppEntry[] = [
     icon: '🎨',
     accent: 'rose',
   },
+  {
+    id: 'organizer',
+    name: 'Organizer',
+    description: 'Keep tasks, notes, and plans neatly in one place.',
+    url: 'https://organizer.rohan-dhanawade.de',
+    icon: '🗂️',
+    accent: 'teal',
+  },
 ]
