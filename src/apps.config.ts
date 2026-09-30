@@ -42,4 +42,12 @@ export const apps: AppEntry[] = [
     icon: '🗂️',
     accent: 'teal',
   },
+  {
+    id: 'sketchpad',
+    name: 'Sketchpad',
+    description: 'Jot quick ideas and freehand sketches on the fly.',
+    url: 'https://sketchpad.rohan-dhanawade.de',
+    icon: '✏️',
+    accent: 'amber',
+  },
 ]
