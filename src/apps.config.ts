@@ -50,4 +50,12 @@ export const apps: AppEntry[] = [
     icon: '✏️',
     accent: 'amber',
   },
+  {
+    id: 'pact',
+    name: 'Pact',
+    description: 'The things we agreed on, sealed.',
+    url: 'https://pact.rohan-dhanawade.de',
+    icon: '🤝',
+    accent: 'violet',
+  },
 ]
